@@ -1,16 +1,16 @@
 # Become AI Data Engineer
 
-Cloudflare Worker deployment for the project.
+An interactive, project-first roadmap for becoming an AI data engineer, served as a Cloudflare Worker.
 
 ## Local development
 
 ```powershell
 npm install
-npx wrangler dev
+npm run dev
 ```
 
 ## Deployment
 
 ```powershell
-npx wrangler deploy
+npm run deploy
 ```
